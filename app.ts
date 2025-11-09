@@ -58,9 +58,9 @@ const boat: IBoat = {
     power: 100,
     draft: 0.42
 };
-console.log("Car:", car);
-console.log("Plane:", plane);
-console.log("Boat:", boat);
+console.log(car);
+console.log(plane);
+console.log(boat);
 
 class VehicleService<T> {
     private items: T[] = [];
@@ -76,5 +76,5 @@ const cars = new VehicleService<ICar>();
 const boats = new VehicleService<IBoat>();
 cars.add(car);
 boats.add(boat);
-console.log("Cars:", cars.list());
-console.log("Boats:", boats.list());
+console.log(cars.list());
+console.log(boats.list());
